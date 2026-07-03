@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Huy ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Nhạc -->
+    <audio id="bgmusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- PASSWORD -->
+    <div class="page active" id="passwordPage">
+
+        <div class="card">
+
+            <h1>🎁</h1>
+
+            <h2>Happy Birthday Huy ❤️</h2>
+
+            <p>
+                Mong là mỗi năm sinh nhật anh đều nhớ đến món quà này em dành tặng riêng cho anh ^^
+<br>
+Mật khẩu là ngày đầu tiên hai đứa mình gặp nhau, nhớ hong nè?
+            </p>
+
+            <input
+                type="password"
+                id="password"
+                maxlength="4"
+                placeholder="Nhập mật khẩu">
+
+            <button onclick="checkPassword()">
+                Mở quà
+            </button>
+
+            <p id="error"></p>
+
+        </div>
+
+    </div>
+
+    <!-- TRANG 1 -->
+    <div class="page" id="page1">
+
+        <div class="card">
+
+            <h2>🎉 Chúc mừng!</h2>
+
+            <p>
+                🔓 Chính xác òi ^^.
+            </p>
+
+            <p>
+                Anh xứng đáng được nhận quà
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- TRANG 2 -->
+    <div class="page" id="page2">
+
+        <div class="card">
+
+            <h2>15/07/1992</h2>
+
+            <p>
+                Today is your birthday...
+            </p>
+
+            <p>
+                Chúc mừng Anh lên level 35 hehe
+            </p>
+
+            <p>
+                Chúc mừng anh một năm qua đã đạt được thành tựu là...
+            </p>
+
+            <h3>
+                Có thêm em ❤️
+            </h3>
+
+            <button onclick="nextPage('page3')">
+                Tiếp tục
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- TRANG 3 -->
+    <div class="page" id="page3">
+
+        <div class="card">
+
+            <h2>💌</h2>
+
+            <div id="typing"></div>
+
+            <button
+                id="nextBtn"
+                onclick="nextPage('page4')">
+
+                Tiếp
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- TRANG CUỐI -->
+    <div class="page" id="page4">
+
+        <div class="card">
+
+            <h2>Happy Birthday ❤️</h2>
+
+            <p>
+                Cảm ơn anh...
+            </p>
+
+            <p>
+                Vì đã bình an sau ca mổ.
+            </p>
+
+            <p>
+                Chúc anh tất cả
+                <br>
+                trừ vất vả lo âu.
+                <br>
+                Chúc anh luôn vui vẻ
+                <br>
+                và mỗi ngày đều cười nhiều hơn, hạnh phúc nhiều hơn.
+            </p>
+
+            <p>
+                Chúc anh càng ngày
+                càng thương em,
+                yêu em hơn nữa.
+            </p>
+
+            <p>
+                Chúc mừng sinh nhật anh.
+            </p>
+
+            <h3>
+                🎁 Tặng anh món quà nho nhỏ ^^ 
+                <br>
+                Yêu Huy...
+            </h3>
+
+            <button
+                id="heartButton">
+
+                ❤️
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html> 
